@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+*.log
+
+datasets/*
+!datasets/.gitkeep
+
+models/**/*.*
+!models/**/.gitkeep
+
+outputs/*
+!outputs/.gitkeep

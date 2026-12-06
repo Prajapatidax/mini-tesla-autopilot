@@ -1,0 +1,13 @@
+numpy
+opencv-python
+pillow
+matplotlib
+pandas
+scikit-learn
+pyyaml
+tqdm
+streamlit
+albumentations
+segmentation-models-pytorch
+torchmetrics
+pytest
